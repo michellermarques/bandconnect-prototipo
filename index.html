@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BandConnect – Protótipo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <a class="logo" onclick="goHome()" href="#">BandConnect</a>
+      <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" placeholder="Buscar bandas..." />
+      </div>
+      <nav>
+        <a href="#" onclick="goHome(); return false;">Início</a>
+        <a href="#">Bandas</a>
+        <a href="#">Shows</a>
+        <button class="btn-login">Login / Cadastro</button>
+      </nav>
+      <button class="menu-mobile" onclick="alert('Menu mobile')">☰</button>
+    </div>
+  </header>
+
+  <!-- PAGE: HOME -->
+  <div id="page-home" class="page active">
+    <main>
+      <div class="container">
+        <div class="section-title">
+          <div class="title-box">Bandas em Destaque</div>
+          <div class="title-sub"></div>
+        </div>
+        <div class="bands-grid" id="bands-grid"></div>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <div class="footer-heading">Sobre</div>
+            <div class="footer-line" style="width:75%"></div>
+            <div class="footer-line" style="width:66%"></div>
+          </div>
+          <div class="footer-section">
+            <div class="footer-heading">Links</div>
+            <div class="footer-line" style="width:50%"></div>
+            <div class="footer-line" style="width:50%"></div>
+            <div class="footer-line" style="width:50%"></div>
+          </div>
+          <div class="footer-section">
+            <div class="footer-heading">Contato</div>
+            <div class="footer-line" style="width:66%"></div>
+            <div class="footer-line" style="width:75%"></div>
+          </div>
+        </div>
+        <div class="footer-bottom"><div class="footer-copy"></div></div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- PAGE: BAND -->
+  <div id="page-band" class="page">
+    <main>
+      <div class="band-cover">[Imagem de Capa]</div>
+      <div class="band-main">
+        <div class="band-header-card">
+          <div class="band-header-inner">
+            <div class="band-title-box" id="band-title">Nome da Banda</div>
+            <div class="action-btns">
+              <button class="btn-action" id="btn-follow" onclick="toggleFollow()">♡ Seguir</button>
+              <button class="btn-action" onclick="alert('Link copiado!')">↗ Compartilhar</button>
+            </div>
+          </div>
+        </div>
+        <div class="band-content">
+          <div class="section-card">
+            <div class="section-heading">Sobre a Banda</div>
+            <div class="line w-full"></div>
+            <div class="line w-full"></div>
+            <div class="line w-4-5"></div>
+            <div class="line w-3-4"></div>
+          </div>
+          <div class="section-card">
+            <div class="section-heading">Álbuns</div>
+            <div class="albums-grid">
+              <div class="album-item"><div class="album-cover">[Capa]</div><div class="line w-full"></div></div>
+              <div class="album-item"><div class="album-cover">[Capa]</div><div class="line w-full"></div></div>
+              <div class="album-item"><div class="album-cover">[Capa]</div><div class="line w-full"></div></div>
+              <div class="album-item"><div class="album-cover">[Capa]</div><div class="line w-full"></div></div>
+            </div>
+          </div>
+          <div class="section-card">
+            <div class="section-heading">Músicas</div>
+            <div id="songs-list"></div>
+          </div>
+          <div class="section-card">
+            <div class="section-heading">Agenda de Shows</div>
+            <div id="shows-list"></div>
+          </div>
+          <div class="section-card">
+            <div class="section-heading">Redes Sociais</div>
+            <div class="social-btns">
+              <button class="social-btn" onclick="alert('Facebook')">f</button>
+              <button class="social-btn" onclick="alert('Instagram')">📷</button>
+              <button class="social-btn" onclick="alert('YouTube')">▶</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn-back" onclick="goHome()">← Voltar para Início</button>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-section">
+            <div class="footer-heading">Sobre</div>
+            <div class="footer-line" style="width:75%"></div>
+            <div class="footer-line" style="width:66%"></div>
+          </div>
+          <div class="footer-section">
+            <div class="footer-heading">Links</div>
+            <div class="footer-line" style="width:50%"></div>
+            <div class="footer-line" style="width:50%"></div>
+            <div class="footer-line" style="width:50%"></div>
+          </div>
+          <div class="footer-section">
+            <div class="footer-heading">Contato</div>
+            <div class="footer-line" style="width:66%"></div>
+            <div class="footer-line" style="width:75%"></div>
+          </div>
+        </div>
+        <div class="footer-bottom"><div class="footer-copy"></div></div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
